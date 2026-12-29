@@ -6,13 +6,41 @@ Each example adds exactly one new idea to the one before it. Read them in order,
 
 ## The ladder
 
-| Level | Focus | Examples | Status |
-|---|---|---|---|
-| `0-hello` | Talking to a model | [hello-world](0-hello/hello-world), system-prompt, conversation, structured-output | hello-world available |
-| `1-tools` | Letting the model act | single-tool-call, tool-loop, react-by-hand | Planned |
-| `2-patterns` | Common agent designs | reflection, planning, routing, agentic-rag | Planned |
-| `3-multi-agent` | Agents working together | handoff, orchestrator-workers, mcp-tools | Planned |
-| `4-production` | Running agents you can trust | prompt-caching, evals, approval-gates, tracing-and-cost, audit-trail | Planned |
+Checked examples are available; the rest are planned.
+
+**`0-hello`: Talking to a model**
+
+- [x] [hello-world](0-hello/hello-world)
+- [ ] system-prompt
+- [ ] conversation
+- [ ] structured-output
+
+**`1-tools`: Letting the model act**
+
+- [ ] single-tool-call
+- [ ] tool-loop
+- [ ] react-by-hand
+
+**`2-patterns`: Common agent designs**
+
+- [ ] reflection
+- [ ] planning
+- [ ] routing
+- [ ] agentic-rag
+
+**`3-multi-agent`: Agents working together**
+
+- [ ] handoff
+- [ ] orchestrator-workers
+- [ ] mcp-tools
+
+**`4-production`: Running agents you can trust**
+
+- [ ] prompt-caching
+- [ ] evals
+- [ ] approval-gates
+- [ ] tracing-and-cost
+- [ ] audit-trail
 
 ## Quick start
 
